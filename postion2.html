@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>positioning in css</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+      
+        header{
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+        .container{
+            display: flex;
+            padding: 20px;
+        }
+        .main-news{
+            width: 70%;
+            margin-right: 20px;
+        }
+        .main-news article{
+            background: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            position: relative;
+
+
+        }
+        .main-news img{
+            width: 70%;
+            border-radius: 5px;
+        }
+        .tag{
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: crimson;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-size: 14px;
+        }
+        .sidebar{
+            width: 30%;
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            height:fit-content;
+            position: sticky;
+            top: 80px;
+
+        }
+        .sidebar h3{
+            margin-top: 0;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+        .sidebar ul{
+            list-style: none;
+            padding: 0;
+        }
+        .sidebar ul li{
+            margin: 10px 0;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+    </style>
+</head>
+
+<body>
+   <header>
+    <h1>Daily News portal</h1>
+
+   </header>
+   <div class="container">
+    <div class="main-news">
+        <article>
+            <span class="tag"> Breaking </span>
+            <img src="https://www.aljazeera.com/wp-content/uploads/2023/02/AP23029343183231.jpg?resize=1920%2C1080&quality=80" alt="war" height="200px">
+            <h2>War breaks out across the world</h2>
+            <p>
+                A "world war" is an international conflict involving most major powers, and the term conventionally refers to World War
+                I (1914-1918) and World War II (1939-1945). World War I was a global conflict involving the Central Powers against the
+                Allied powers, sparked by the assassination of Archduke Franz Ferdinand and fueled by complex alliances
+            </p>
+            
+        </article>
+
+        <article>
+            <span class="tag"> Breaking </span>
+            <img src="https://www.aljazeera.com/wp-content/uploads/2023/02/AP23029343183231.jpg?resize=1920%2C1080&quality=80"
+                alt="war" height="200px">
+            <h2>War breaks out across the world</h2>
+            <p>
+                A "world war" is an international conflict involving most major powers, and the term conventionally refers to
+                World War
+                I (1914-1918) and World War II (1939-1945). World War I was a global conflict involving the Central Powers
+                against the
+                Allied powers, sparked by the assassination of Archduke Franz Ferdinand and fueled by complex alliances
+            </p>
+        
+        </article>
+
+
+    </div>
+    <div class="sidebar">
+    
+        <h3>Top Stories</h3>
+    
+        <ul>
+    
+            <li>New health policy announced</li>
+    
+            <li>Sports: Local team wins trophy</li>
+    
+            <li>Weather update: Rain expected</li>
+    
+            <li>Market: Stocks rise steadily</li>
+    
+        </ul>
+    
+    </div>
+
+   </div>
+</body>
+
+</html>
